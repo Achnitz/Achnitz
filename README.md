@@ -1,37 +1,24 @@
-# Felipe Achnitz
+## Hi, I'm Felipe 👋
 
-M&A Analyst transitioning to Data & AI.
+**M&A and corporate finance professional** working on energy and infrastructure deals in Brazil: valuation, project finance, impairment testing and due diligence, from origination to closing.
 
-3+ years in corporate finance (DCF, valuation, project finance) at EDP Brasil.
-Now building technical skills to work at the intersection of finance and data.
+I build tools that put finance judgment into code, and I test how well AI handles real deal-team work.
 
-## Currently learning
-- SQL (data analysis and financial screening)
-- Python (pandas, automation)
-- AI applied to business workflows
+### Featured project
 
-## Projects
-> First projects coming soon.
+**[llm-finance-eval](https://github.com/Achnitz/llm-finance-eval)**: an auditable benchmark for LLMs on corporate finance and M&A tasks (cost of capital, DCF, EV-to-equity bridge, completion accounts, earn-outs, IAS 36 impairment, sculpted project finance debt). The answer key is computed in code and the grader is deterministic.
 
-## Background
-- M&A & Business Development — EDP Brasil (energy & infrastructure)
-- Financial modeling: three-statement, DCF, project finance
-- FGV — Postgraduate in Finance and Economics
+### What I work with
 
-## Contact
-- LinkedIn: [felipe-achnitz](https://linkedin.com/in/felipe-achnitz)
-- Email: achnitzfelipe@gmail.com
-<!--
-**Achnitz/Achnitz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Finance:** DCF and multiples valuation, three-statement and project finance models, IAS 36 / CPC 01 impairment, buy-side and sell-side due diligence (VDR, Q&A, advisors), regulated assets
+- **Tools:** Python (pandas), SQL, Excel modeling, generative AI for analysis
+- **Languages:** Portuguese (native), English (advanced), Spanish (basic)
 
-Here are some ideas to get you started:
+### Background
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- M&A at **EDP Brasil** (2023–present): divestiture of two hydro plants to ENGIE (~BRL 2.9bn), winning bids in transmission auctions
+- Economics, Mackenzie · Postgraduate in Finance & Economics, FGV EESP
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/felipe-achnitz)
