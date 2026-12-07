@@ -47,10 +47,11 @@
       <h4>Latest writing</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Para estabilizar a dívida, o próximo governo precisa de um superávit de 4% do PIB](https://achnitz.substack.com/p/para-estabilizar-a-divida-o-proximo)
+- [A IA ficou com o estágio](https://achnitz.substack.com/p/a-ia-ficou-com-o-estagio) <sub>Dec 4, 2026</sub>
+- [Para estabilizar a dívida, o próximo governo precisa de um superávit de 4% do PIB](https://achnitz.substack.com/p/para-estabilizar-a-divida-o-proximo) <sub>Dec 1, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
-<sub>Updated daily from the <a href="https://achnitz.substack.com">Substack</a> feed. Posts in Portuguese.</sub>
+<sub>All posts on <a href="https://achnitz.substack.com/archive">Substack</a>, in Portuguese.</sub>
     </td>
   </tr>
 </table>
