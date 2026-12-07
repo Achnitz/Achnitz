@@ -1,17 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="llm-finance-eval scorecard">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="llm-finance-eval v2 hard leaderboard">
   <rect width="1200" height="750" fill="#fbfaf7"/>
-  <text x="60" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="48" fill="#12141A">Tasks solved, v1 suite (22 tasks)</text>
-  <text x="60" y="146" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#6b6f78">Deterministic grader, answer key computed in code</text>
+  <text x="60" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="48" fill="#12141A">Hard suite: tasks solved out of 10</text>
+  <text x="60" y="146" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#6b6f78">v2, five models via OpenRouter, Dec 2026 · deterministic grader</text>
   <g font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#12141A">
-    <text x="60" y="280">Claude Opus 5.5</text>
-    <rect x="380" y="246" width="720" height="48" fill="#C89B3C"/>
-    <text x="1080" y="281" text-anchor="end" fill="#ffffff" font-weight="700">22/22</text>
-    <text x="60" y="390">Claude Sonnet 5.5</text>
-    <rect x="380" y="356" width="720" height="48" fill="#C89B3C"/>
-    <text x="1080" y="391" text-anchor="end" fill="#ffffff" font-weight="700">22/22</text>
-    <text x="60" y="500">v2 "hard" suite</text>
-    <rect x="380" y="466" width="720" height="48" fill="none" stroke="#c9c5bb" stroke-width="2" stroke-dasharray="10 8"/>
-    <text x="740" y="501" text-anchor="middle" fill="#6b6f78">in progress</text>
+    <text x="60" y="249">Claude Sonnet 5.5</text>
+    <rect x="380" y="215" width="720" height="48" fill="#ecebe6"/>
+    <rect x="380" y="215" width="720" height="48" fill="#C89B3C"/>
+    <text x="1082" y="250" text-anchor="end" fill="#ffffff" font-weight="700">10/10</text>
+    <text x="60" y="337">GPT-5.6 Sol</text>
+    <rect x="380" y="303" width="720" height="48" fill="#ecebe6"/>
+    <rect x="380" y="303" width="720" height="48" fill="#C89B3C"/>
+    <text x="1082" y="338" text-anchor="end" fill="#ffffff" font-weight="700">10/10</text>
+    <text x="60" y="425">Gemini 3.1 Pro</text>
+    <rect x="380" y="391" width="720" height="48" fill="#ecebe6"/>
+    <rect x="380" y="391" width="720" height="48" fill="#C89B3C"/>
+    <text x="1082" y="426" text-anchor="end" fill="#ffffff" font-weight="700">10/10</text>
+    <text x="60" y="513">Claude Opus 5.5</text>
+    <rect x="380" y="479" width="720" height="48" fill="#ecebe6"/>
+    <rect x="380" y="479" width="648" height="48" fill="#9aa0a8"/>
+    <text x="1010" y="514" text-anchor="end" fill="#ffffff" font-weight="700">9/10</text>
+    <text x="60" y="601">GPT-5.6 Terra</text>
+    <rect x="380" y="567" width="720" height="48" fill="#ecebe6"/>
+    <rect x="380" y="567" width="504" height="48" fill="#9aa0a8"/>
+    <text x="866" y="602" text-anchor="end" fill="#ffffff" font-weight="700">7/10</text>
   </g>
-  <text x="60" y="680" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#6b6f78">WACC · DCF · EV-to-equity · completion accounts · IAS 36 · project finance</text>
+  <text x="60" y="700" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#6b6f78">Deal traps · conflicting inputs · LBO · PPA. Earlier v1 suite (22 tasks): Opus and Sonnet 22/22</text>
 </svg>

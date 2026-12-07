@@ -30,7 +30,7 @@
     <td width="50%" valign="top">
       <a href="https://github.com/Achnitz/llm-finance-eval"><img src="assets/llm-finance-eval.svg" alt="llm-finance-eval scorecard"></a>
       <h4><a href="https://github.com/Achnitz/llm-finance-eval">llm-finance-eval</a></h4>
-      An auditable benchmark for LLMs on corporate finance and M&A: cost of capital, DCF, EV-to-equity bridge, completion accounts, earn-outs, IAS 36 impairment, sculpted project finance debt. The answer key is computed in code and the grader is deterministic.
+      An auditable benchmark for LLMs on corporate finance and M&A: cost of capital, DCF, EV-to-equity bridge, completion accounts, earn-outs, IAS 36 impairment, sculpted project finance debt. The answer key is computed in code and the grader is deterministic. Five frontier models on the hard suite: <a href="https://github.com/Achnitz/llm-finance-eval/blob/main/results/LEADERBOARD.md">leaderboard</a>.
       <br><br>
       <code>Python</code> <code>Claude API</code> <code>OpenRouter</code>
     </td>
