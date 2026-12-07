@@ -45,11 +45,12 @@
     </td>
     <td width="50%" valign="top">
       <h4>Latest writing</h4>
+
 <!-- BLOG-POST-LIST:START -->
 - [Para estabilizar a dívida, o próximo governo precisa de um superávit de 4% do PIB](https://achnitz.substack.com/p/para-estabilizar-a-divida-o-proximo)
 <!-- BLOG-POST-LIST:END -->
 
-      <sub>Updated daily from the <a href="https://achnitz.substack.com">Substack</a> feed. Posts in Portuguese.</sub>
+<sub>Updated daily from the <a href="https://achnitz.substack.com">Substack</a> feed. Posts in Portuguese.</sub>
     </td>
   </tr>
 </table>
