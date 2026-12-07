@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="Felipe Achnitz: economics, deals and open data from Brazil">
+  <rect width="1280" height="300" rx="10" fill="#16181d"/>
+  <g stroke="#2a2d34" stroke-width="1">
+    <line x1="620" y1="240" x2="1220" y2="240"/><line x1="620" y1="190" x2="1220" y2="190"/>
+    <line x1="620" y1="140" x2="1220" y2="140"/><line x1="620" y1="90" x2="1220" y2="90"/>
+  </g>
+  <polyline fill="none" stroke="#5b616c" stroke-width="2.5" points="620,200 680,192 740,205 800,178 860,170 920,182 980,150 1040,158 1100,131 1160,140 1220,118"/>
+  <polyline fill="none" stroke="#C89B3C" stroke-width="4" stroke-linejoin="round" points="620,232 680,214 740,220 800,186 860,196 920,160 980,168 1040,128 1100,138 1160,98 1220,72"/>
+  <circle cx="1220" cy="72" r="7" fill="#C89B3C"/>
+  <text x="1196" y="56" fill="#C89B3C" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" text-anchor="end">r − g</text>
+  <text x="64" y="140" fill="#f2efe8" font-family="Georgia, 'Times New Roman', serif" font-size="58">Felipe Achnitz</text>
+  <rect x="66" y="164" width="72" height="3" fill="#C89B3C"/>
+  <text x="64" y="208" fill="#b9bcc4" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic">Economics, deals and open data from Brazil</text>
+</svg>
